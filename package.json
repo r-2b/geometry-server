@@ -1,0 +1,20 @@
+{
+  "name": "geometry-server",
+  "version": "1.0.0",
+  "description": "Allowlisted HTTPS reverse proxy for the browser port of Geometry Dash (Cloudflare Workers, Vercel Edge, Netlify Edge, Deno, Bun, Node, Docker).",
+  "type": "module",
+  "main": "src/core.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "dev:worker": "npx wrangler dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/genizy/gd-webport-server.git"
+  }
+}

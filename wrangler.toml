@@ -1,0 +1,7 @@
+name = "geometry-server"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+# Optional: replace or extend the host allowlist.
+# [vars]
+# GD_PROXY_EXTRA_HOSTS = "example.org,.example.net"

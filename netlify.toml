@@ -1,0 +1,5 @@
+# The edge function in netlify/edge-functions/proxy.js handles every path
+# (config.path = "/*"), so nothing from the publish directory is ever served.
+[build]
+  publish = "."
+  edge_functions = "netlify/edge-functions"
